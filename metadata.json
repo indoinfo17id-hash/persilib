@@ -1,0 +1,6 @@
+{
+  "name": "Pustaka Aksara — Perpustakaan Digital",
+  "description": "Aplikasi perpustakaan digital untuk meminjam buku secara daring, membaca PDF langsung di aplikasi, mengunggah dokumen PDF di dasbor admin, dan mengelola notifikasi pengingat keterlambatan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
